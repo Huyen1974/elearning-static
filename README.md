@@ -8,7 +8,7 @@ GitHub Pages phục vụ trang và **tự gia hạn HTTPS**. Không có máy ch�
 - Repo này → Settings → Pages: nguồn `main` / thư mục gốc, Custom domain `elearning.incomexsaigoncorp.vn`, bật «Enforce HTTPS».
 - Tệp:
   - `index.html` — trang thông báo.
-  - `404.html` — bản sao của `index.html`, để mọi đường dẫn cũ như `/bai-hoc/5` vẫn hiện thông báo.
+  - `404.html` — bản sao của `index.html`, để mọi đường dẫn cũ như `/bai-hoc/5` vẫn hiện thông báo (máy chủ trả mã 404, người xem vẫn thấy trang).
   - `service-worker.js`, `expo-service-worker.js` — worker tự gỡ: máy học viên còn bản app cũ sẽ xoá cache và về trang này.
   - `CNAME` — tên miền.
   - `.nojekyll` — tắt Jekyll.
